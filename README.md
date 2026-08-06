@@ -34,6 +34,10 @@ Welcome to my personal computing matrix. I build local-first, low-latency, zero-
 * **[qiskit-serverless](https://github.com/M4tth4ck333/qiskit-serverless):** Distributed asynchronous quantum-classical pattern orchestrator.
 * **[qiskit-addon-slc](https://github.com/M4tth4ck333/qiskit-addon-slc):** Sample-based low-cost circuit cutting for molecular VQE execution.
 
+### 5. Smart Glasses, Wearable Edge & AR-Stream
+* **[Edge_AI_SmartGlasses](https://github.com/Mentra-Community/Edge_AI_SmartGlasses):** Localized on-device AI computer vision and processing models for open-source smart glasses.
+* **[MentraOS-Extended-Example-App](https://github.com/Mentra-Community/MentraOS-Extended-Example-App):** Advanced modular application implementations utilizing MentraOS data streams, voice tool calls, 
+* **[RtmpStreamExampleBasic](https://github.com/Mentra-Community/RtmpStreamExampleBasic):** Lightweight streaming pipeline examples for real-time video/audio ingestion and broadcasting from wearable nodes.
 ---
 
 ## 📊 System Architecture & Data Flow
